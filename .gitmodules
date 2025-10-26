@@ -1,0 +1,6 @@
+[submodule "watchout-web"]
+	path = watchout-web
+	url = https://github.com/spineda1208/watchout-web.git
+[submodule "watchout-mobile"]
+	path = watchout-mobile
+	url = https://github.com/tslcp/watchout-mobile.git
