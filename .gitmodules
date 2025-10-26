@@ -4,6 +4,9 @@
 [submodule "watchout-mobile"]
 	path = watchout-mobile
 	url = https://github.com/tslcp/watchout-mobile.git
+[submodule "watchout-server"]
+	path = watchout-server
+	url = https://github.com/spineda1208/watchout-server.git
 [submodule "watchout-ml"]
 	path = watchout-ml
 	url = https://github.com/i-deal/watchout-ml.git
